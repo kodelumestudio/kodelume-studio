@@ -1,1 +1,93 @@
-
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kodelume Studio | Web Design</title>
+<meta name="description" content="Moderní weby pro firmy a tvůrce. Modern websites for businesses and creators.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#0b131b;color:#f5f8fa;font-family:Arial,sans-serif;line-height:1.6}
+header{display:flex;justify-content:space-between;align-items:center;padding:25px 7%;border-bottom:1px solid #263642}
+.logo{font-size:21px;font-weight:800;letter-spacing:2px}
+.logo span,.accent{color:#69ddc9}
+button{background:transparent;color:white;border:1px solid #69ddc9;border-radius:8px;padding:9px 16px;cursor:pointer}
+main{max-width:1150px;margin:auto;padding:0 7%}
+.hero{padding:110px 0}
+h1{font-size:clamp(42px,8vw,82px);line-height:1.1;letter-spacing:-3px;margin:12px 0 25px}
+h2{font-size:36px;margin-bottom:25px}
+p{color:#b4c3cd}
+.eyebrow{color:#69ddc9;text-transform:uppercase;letter-spacing:3px;font-size:12px}
+.btn{display:inline-block;margin-top:20px;padding:14px 25px;background:#69ddc9;color:#09221e;border-radius:8px;text-decoration:none;font-weight:bold}
+section{padding:45px 0 75px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#15232d;border:1px solid #2b3d48;border-radius:15px;padding:26px}
+.card h3{margin:10px 0}
+.price{font-size:24px;color:#69ddc9;font-weight:bold}
+.demo{height:140px;border-radius:9px;padding:18px;display:flex;align-items:end;font-weight:bold;font-size:23px}
+.cafe{background:linear-gradient(130deg,#d4ad7e,#563a30)}
+.photo{background:linear-gradient(130deg,#537b8c,#242d49)}
+.craft{background:linear-gradient(130deg,#8b9b81,#273b32)}
+footer{padding:25px 7%;border-top:1px solid #263642;color:#aab8c2}
+body:not(.english) [data-en],body.english [data-cs]{display:none}
+@media(max-width:750px){.grid{grid-template-columns:1fr}.hero{padding:65px 0}header{padding:20px}main{padding:0 20px}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">KODE<span>LUME</span></div>
+<button id="language">EN</button>
+</header>
+<main>
+<div class="hero">
+<div class="eyebrow">Kodelume Studio / Digital Design</div>
+<h1 data-cs>Webové stránky, které <span class="accent">zaujmou.</span></h1>
+<h1 data-en>Websites built to <span class="accent">stand out.</span></h1>
+<p data-cs>Moderní design, čistý kód a dostupné ceny. Tvoříme webové stránky pro malé firmy, živnostníky a tvůrce.</p>
+<p data-en>Modern design, clean code and affordable pricing. We build websites for small businesses and creators.</p>
+<a class="btn" href="#contact"><span data-cs>Kontaktovat nás</span><span data-en>Get in touch</span></a>
+</div>
+<section id="services">
+<div class="eyebrow">Services / Služby</div>
+<h2 data-cs>Co nabízíme</h2>
+<h2 data-en>What we offer</h2>
+<div class="grid">
+<article class="card"><h3>Landing Page</h3><p data-cs>Jednostránkový web pro prezentaci vašich služeb.</p><p data-en>A single-page website for your business.</p><div class="price">od 1 990 Kč</div></article>
+<article class="card"><h3 data-cs>Firemní web</h3><h3 data-en>Business Website</h3><p data-cs>Web do tří stránek s responzivním designem.</p><p data-en>Up to three responsive pages.</p><div class="price">od 3 990 Kč</div></article>
+<article class="card"><h3 data-cs>Rozšířený web</h3><h3 data-en>Extended Website</h3><p data-cs>Web do pěti stránek pro širší nabídku.</p><p data-en>Up to five pages for a broader offering.</p><div class="price">od 5 990 Kč</div></article>
+</div>
+<p data-cs>Orientační zaváděcí ceny. Hosting a externí služby nejsou zahrnuty.</p>
+<p data-en>Indicative introductory prices in CZK. Hosting and third-party services are excluded.</p>
+</section>
+<section id="portfolio">
+<div class="eyebrow">Portfolio / Concepts</div>
+<h2 data-cs>Ukázky designu</h2>
+<h2 data-en>Design concepts</h2>
+<p data-cs>Fiktivní ukázky stylu, nikoli dokončené zakázky skutečných klientů.</p>
+<p data-en>Fictional style concepts, not completed client projects.</p>
+<div class="grid">
+<div class="card"><div class="demo cafe">CAFÉ NOVA</div><h3 data-cs>Kavárna</h3><h3 data-en>Café</h3></div>
+<div class="card"><div class="demo photo">LENS STUDIO</div><h3 data-cs>Fotograf</h3><h3 data-en>Photographer</h3></div>
+<div class="card"><div class="demo craft">CRAFT & CO.</div><h3 data-cs>Řemeslník</h3><h3 data-en>Craft Business</h3></div>
+</div>
+</section>
+<section id="contact">
+<div class="eyebrow">Contact / Kontakt</div>
+<h2 data-cs>Začněme spolupracovat</h2>
+<h2 data-en>Let's work together</h2>
+<p data-cs>Kontaktní e-mail připravujeme. Zatím jde o ukázkovou verzi webu.</p>
+<p data-en>Our contact email is being set up. This is a preview website.</p>
+</section>
+</main>
+<footer>© 2026 Kodelume Studio · Preview</footer>
+<script>
+document.getElementById('language').addEventListener('click',function(){
+document.body.classList.toggle('english');
+const en=document.body.classList.contains('english');
+this.textContent=en?'CZ':'EN';
+document.documentElement.lang=en?'en':'cs';
+});
+</script>
+</body>
+</html>
