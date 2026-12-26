@@ -32,6 +32,7 @@ section{padding:45px 0 75px}
 footer{padding:25px 7%;border-top:1px solid #263642;color:#aab8c2}
 body:not(.english) [data-en],body.english [data-cs]{display:none}
 @media(max-width:750px){.grid{grid-template-columns:1fr}.hero{padding:65px 0}header{padding:20px}main{padding:0 20px}h1{letter-spacing:-1px}}
+.portfolio-card{display:block;color:inherit;text-decoration:none;transition:transform .2s,border-color .2s}.portfolio-card:hover,.portfolio-card:focus-visible{border-color:#69ddc9;transform:translateY(-3px)}.portfolio-card .demo{background-size:cover;background-position:center;color:#fff}.portfolio-card span{color:#69ddc9}
 </style>
 </head>
 <body>
@@ -67,9 +68,9 @@ body:not(.english) [data-en],body.english [data-cs]{display:none}
 <p data-cs>Fiktivní ukázky stylu, nikoli dokončené zakázky skutečných klientů.</p>
 <p data-en>Fictional style concepts, not completed client projects.</p>
 <div class="grid">
-<div class="card"><div class="demo cafe">CAFÉ NOVA</div><h3 data-cs>Kavárna</h3><h3 data-en>Café</h3></div>
-<div class="card"><div class="demo photo">LENS STUDIO</div><h3 data-cs>Fotograf</h3><h3 data-en>Photographer</h3></div>
-<div class="card"><div class="demo craft">CRAFT & CO.</div><h3 data-cs>Řemeslník</h3><h3 data-en>Craft Business</h3></div>
+<a class="card portfolio-card" href="maison-noir.html"><div class="demo cafe" style="background-image:linear-gradient(0deg,#000a,transparent),url(https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80)">MAISON NOIR</div><h3 data-cs>Restaurace</h3><h3 data-en>Restaurant</h3><span data-cs>Otevřít web →</span><span data-en>View website →</span></a>
+<a class="card portfolio-card" href="forma-studio.html"><div class="demo photo" style="background-image:linear-gradient(0deg,#000a,transparent),url(https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80)">FORMA STUDIO</div><h3 data-cs>Architektura</h3><h3 data-en>Architecture</h3><span data-cs>Otevřít web →</span><span data-en>View website →</span></a>
+<a class="card portfolio-card" href="iron-district.html"><div class="demo craft" style="background-image:linear-gradient(0deg,#000a,transparent),url(https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=80)">IRON DISTRICT</div><h3 data-cs>Fitness centrum</h3><h3 data-en>Fitness centre</h3><span data-cs>Otevřít web →</span><span data-en>View website →</span></a>
 </div>
 </section>
 <section id="contact">
@@ -91,3 +92,4 @@ document.documentElement.lang=en?'en':'cs';
 </script>
 </body>
 </html>
+
